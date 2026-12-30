@@ -9,7 +9,7 @@
 **License wording (LSG-171)**
 
 - `LICENSE`: the GPL option no longer says "non-commercial". GPL-3.0 allows any use, commercial use included; obligations apply only when the software is distributed. The commercial license is described as the option for closed products distributed without source code. No change to the license itself
-- `LICENSE` now contains the full GPL-3.0 text (verbatim from gnu.org) instead of a link
+- `LICENSE` now contains only the full GPL-3.0 text (verbatim from gnu.org), so GitHub detects the license; the dual-license note moved to the new `LICENSE-COMMERCIAL.md`, linked from the README
 
 ---
 
