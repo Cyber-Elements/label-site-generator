@@ -4,6 +4,14 @@
 
 ---
 
+### Unreleased
+
+**License wording (LSG-171)**
+
+- `LICENSE`: the GPL option no longer says "non-commercial". GPL-3.0 allows any use, commercial use included; obligations apply only when the software is distributed. The commercial license is described as the option for closed products distributed without source code. No change to the license itself
+
+---
+
 ### v5.2.8 — 2026-12-07
 
 **Security: dependency updates (LSG-170)**
