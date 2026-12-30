@@ -207,4 +207,4 @@ If you find this tool useful for your label or band, you can support the ongoing
 
 ---
 
-GPL-3.0-or-later — see [LICENSE](LICENSE). A commercial license is also available, see [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md).
+GPL-3.0-or-later — see [LICENSE](LICENSE). A commercial license is also available, see [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md). Contributions need the Contributor License Agreement in [CONTRIBUTING.md](CONTRIBUTING.md).

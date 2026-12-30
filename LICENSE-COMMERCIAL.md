@@ -23,6 +23,12 @@ source code, a commercial license is available from the copyright holder.
 
 Contact: info@aenaos-records.com
 
+## Contributions
+
+Contributions are only accepted with the Contributor License Agreement (CLA)
+in [`CONTRIBUTING.md`](CONTRIBUTING.md), which allows the copyright holder to
+offer the contributed code under both licenses above.
+
 ## Content and data are not covered
 
 This license covers the software only. Your own label content and data
