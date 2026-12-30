@@ -11,6 +11,7 @@
 - `LICENSE`: the GPL option no longer says "non-commercial". GPL-3.0 allows any use, commercial use included; obligations apply only when the software is distributed. The commercial license is described as the option for closed products distributed without source code. No change to the license itself
 - `LICENSE` now contains only the full GPL-3.0 text (verbatim from gnu.org), so GitHub detects the license; the dual-license note moved to the new `LICENSE-COMMERCIAL.md`, linked from the README
 - New `CONTRIBUTING.md`: fixes only (maintenance mode), Contributor License Agreement for every contribution so the code stays dual-licensable; `.github/pull_request_template.md` asks for the CLA confirmation
+- Additional permission under GPL-3.0 section 7 for generated websites (`LICENSE-COMMERCIAL.md`): the files of a generated site, including parts copied from or based on the templates, styles and scripts, may be used and published under any terms; the generator itself stays GPL-3.0-or-later
 
 ---
 
